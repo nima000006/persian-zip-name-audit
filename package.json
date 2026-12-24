@@ -1,0 +1,27 @@
+{
+  "name": "persian-zip-name-audit",
+  "version": "1.0.0",
+  "description": "Offline ZIP filename metadata audit",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/audit.test.ts",
+    "dev": "vite",
+    "build": "tsc && vite build && node scripts/inline.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@zip.js/zip.js": "2.28.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "playwright": "1.66.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}
